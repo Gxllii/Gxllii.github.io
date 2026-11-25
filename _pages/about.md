@@ -15,9 +15,9 @@ I am a member of the programming languages and compilers group (led by [Prof. Hu
 **We are looking for self-motivated students in deep learning systems and compilers. Please send me an email with your CV if interested.**  
 
 # 🔥 News
-- *2026.11*: 🎉 SlotFit, DyGE, and DySTOR are accepted by [CGO (CCF-B)][999].
-- *2026.08*: 🎉 HaloED is accepted by [CGO (CCF-B)][999].
-- *2026.08*: 🎉 FHE-CodeEval is accepted by [EMNLP (CCF-B)][999].
+- *2026.11*: 🎉 SlotFit, DyGE, and DySTOR are accepted by [CGO (CCF-B)][118].
+- *2026.08*: 🎉 HaloED is accepted by [CGO (CCF-B)][118].
+- *2026.08*: 🎉 FHE-CodeEval is accepted by [EMNLP (CCF-B)][117].
 - *2026.05*: 🎉 MoonPoly is accepted by [TACO (CCF-A)][108].
 - *2026.05*: 🎉 LEGO and CONTINUUM are accepted by [ICML (CCF-A)][116].
 - *2026.05*: 🎉 DACOS is accepted by [EURO-PAR (CCF-B)][115].
@@ -35,11 +35,11 @@ I am a member of the programming languages and compilers group (led by [Prof. Hu
 * ``CCF-B`` ``CGO'27`` [DyGE: Exploiting operator dispatch pipelines for efficient dynamic-graph execution of neural networks on Ascend NPUs.][999] Qiuchu Yu, Zhaoyang Hao, **Guangli Li\***, Xiaobing Feng, Jingling Xue, Huimin Cui. International Symposium on Code Generation and Optimization, 2027.
 * ``CCF-B`` ``CGO'27`` [SlotFit: Throughput-oriented packing for FHE Transformer inference under dynamic inputs.][999] Yuechen Mu, **Guangli Li\***, Qihan Cai, Zhongcheng Zhang, Qiuchu Yu, Xiaobing Feng, Huimin Cui, Jingling Xue\*. International Symposium on Code Generation and Optimization, 2027.
 * ``CCF-B`` ``CGO'27`` [HaloED: Halo-preserving encrypted CNN encoder–decoder inference under CKKS.][999] Qihan Cai, **Guangli Li\***, Yibing Xu, Yuechen Mu, Qiuchu Yu, Zhongcheng Zhang, Jingling Xue\*. International Symposium on Code Generation and Optimization, 2027.
-* ``CCF-B`` ``EMNLP'26`` [FHE-CodeEval: Benchmarking large language models for fully homomorphic encryption code generation.][999] Qiuchu Yu, **Guangli Li\***, Shuoming Zhang, Ruiyuan Xu, Qihan Cai, Jingling Xue, Xiaobing Feng, Huimin Cui. The 2026 Conference on Empirical Methods in Natural Language Processing, 2026. 
+* ``CCF-B`` ``EMNLP'26`` [FHE-CodeEval: Benchmarking large language models for fully homomorphic encryption code generation.][239] Qiuchu Yu, **Guangli Li\***, Shuoming Zhang, Ruiyuan Xu, Qihan Cai, Jingling Xue, Xiaobing Feng, Huimin Cui. The 2026 Conference on Empirical Methods in Natural Language Processing, 2026. 
 * ``CCF-A`` ``TACO'26`` [MoonPoly: Bridging code generation and adaptive execution via micro-kernel polymerization for optimizing dynamic-shape tensor operators.][237] Yangyu Zhang, **Guangli Li\***, Feng Yu, Fan Luo, Qianqi Sun, Xueying Wang, Jiacheng Zhao, Huimin Cui, Xiaobing Feng, Jingling Xue. ACM Transactions on Architecture and Code Optimization, 2026.
 * ``CCF-A`` ``ICML'26`` [LEGO: An LLM-enabled hierarchical optimizer for tensor computation graphs with structure-aware search and compositional synthesis.][236] Ruiyuan Xu, Shuoming Zhang, **Guangli Li\***, Qiuchu Yu, Rui Zhang, Yangyu Zhang, Hao Qian, Chunwei Xia, Jiacheng Zhao, Chenxi Wang, Xiaobing Feng, Jingling Xue, Huimin Cui. International Conference on Machine Learning, 2026.
 * ``CCF-A`` ``ICML'26`` [CONTINUUM: Restoring the contiguous tensor abstraction efficiently for dynamic AI workloads via hardware virtualization.][235] Yangyu Zhang, Shuoming Zhang, Chunwei Xia, Shuaijiang Li, Zhicheng Li, Ruiyuan Xu, Zheming Yang, Lei Chen, Yuan Wen, **Guangli Li**, Xiaobing Feng, Huimin Cui, Jiacheng Zhao. International Conference on Machine Learning, 2026.  (*Spotlight Paper* ✨)
-* ``CCF-B`` ``EURO-PAR'26`` [DACOS: Dependency-aware cross-kernel overlapping for optimizing short-sequence workloads in LLM applications.][999] Zhaoyang Hao, **Guangli Li\***, Fan Luo, Hao Qian, Xueying Wang, Jiacheng Zhao, Xiaobing Feng, Huimin Cui, Jingling Xue. International European Conference on Parallel and Distributed Computing, 2026.
+* ``CCF-B`` ``EURO-PAR'26`` [DACOS: Dependency-aware cross-kernel overlapping for optimizing short-sequence workloads in LLM applications.][238] Zhaoyang Hao, **Guangli Li\***, Fan Luo, Hao Qian, Xueying Wang, Jiacheng Zhao, Xiaobing Feng, Huimin Cui, Jingling Xue. International European Conference on Parallel and Distributed Computing, 2026.
 * ``CCF-A`` ``OSDI'26`` [A GPU memory allocator with device-side page table materialization and deferred TLB coherence][234]. Yangyu Zhang, Lei Chen, Chunwei Xia, Shuaijiang Li, Shuoming Zhang, Zhicheng Li, Qianqi Sun, Jiawei Xiao, Ruiyuan Xu, Ao Chen, **Guangli Li**, Xiaobing Feng, Huimin Cui, Chenxi Wang, Jiacheng Zhao. 20th USENIX Symposium on Operating Systems Design and Implementation, 2026.
 * ``CCF-A`` ``SCIS'26`` [Large processor chip model][233]. Kaiyan Chang, Mingzhi Chen, Yunji Chen, Zhirong Chen, Dongrui Fan, Junfeng Gong, Nan Guo, Yinhe Han, Qinfen Hao, Shuo Hou, Xuan Huang, Pengwei Jin, Changxin Ke, Cangyuan Li, **Guangli Li**, Huawei Li, Kuan Li, Naipeng Li, Shengwen Liang, Cheng Liu, Hongwei Liu, Jiahua Liu, Junliang Lv, Jianan Mu, Jin Qin, Bin Sun, Chenxi Wang, Duo Wang, Mingjun Wang, Ying Wang, Chenggang Wu, Peiyang Wu, Teng Wu, Xiao Xiao, Mengyao Xie, Chenwei Xiong, Ruiyuan Xu, Mingyu Yan, Xiaochun Ye, Kuai Yu, Rui Zhang, Shuoming Zhang, Jiacheng Zhao. Science China Information Sciences, 2026.
 * ``CCF-B`` ``CGO'26`` [Progressive low-precision approximation of tensor operators on GPUs: Enabling greater trade-offs between performance and accuracy][232]. Fan Luo, **Guangli Li\***, Zhaoyang Hao, Xueying Wang, Xiaobing Feng, Huimin Cui, Jingling Xue. International Symposium on Code Generation and Optimization, 2026.
@@ -200,6 +200,8 @@ CCF-Baidu Open Fund, Principal Investigator, 2022-2023.
 [114]:https://ai4hpcc.github.io/ai4hpcc-2026/
 [115]:https://2026.euro-par.org/
 [116]:https://icml.cc/
+[117]:https://2026.emnlp.org/
+[118]:https://2027.cgo.org/
 [201]:https://link.springer.com/chapter/10.1007/978-3-030-01418-6_1
 [202]:https://link.springer.com/chapter/10.1007/978-3-030-01418-6_40
 [203]:https://ieeexplore.ieee.org/abstract/document/8891649/
@@ -237,4 +239,6 @@ CCF-Baidu Open Fund, Principal Investigator, 2022-2023.
 [235]:https://icml.cc/virtual/2026/poster/62347
 [236]:https://icml.cc/virtual/2026/poster/62027
 [237]:https://dl.acm.org/doi/abs/10.1145/3818618
+[238]:https://link.springer.com/chapter/10.1007/978-3-032-35251-4_28
+[239]:https://aclanthology.org/2026.findings-emnlp.600/
 [999]:https://gxllii.github.io/
