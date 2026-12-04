@@ -97,6 +97,7 @@ CCF-Baidu Open Fund, Principal Investigator, 2022-2023.
 
 # 🏢 Professional Services
 * Program Committee Member for *International Symposium on Code Generation and Optimization (CGO), 2027*
+* Program Committee Member for *International Conference on Compiler Construction (CC), 2027*  
 * Program Committee Member for *AI for High Performance Compiler Construction Workshop (AI4HPCC’26), 2026*
 * Program Committee Member for *30th ACM SIGOPS China Workshop on Computer Systems (ChinaSys’26 Spring), 2026*
 * Program Committee Member for *29th ACM SIGOPS China Workshop on Computer Systems (ChinaSys’25 Winter), 2025*
